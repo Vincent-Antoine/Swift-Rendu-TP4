@@ -1,0 +1,13 @@
+**/.build/
+**/.swiftpm/
+**/DerivedData/
+**/xcuserdata/
+**/*.xcodeproj
+**/*.xcworkspace
+**/db.sqlite
+**/db.sqlite-*
+.DS_Store
+.env
+.env.*
+!.env.example
+default.profraw
